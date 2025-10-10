@@ -3,7 +3,7 @@
 
 #include <QObject>
 
-#include <keychain.h>
+#include <qt5keychain/keychain.h>
 
 class KeyChainClass : public QObject
 {
